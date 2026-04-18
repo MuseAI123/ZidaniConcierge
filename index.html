@@ -14,42 +14,29 @@ body {
   margin:0;
   font-family:'Inter', sans-serif;
   color:white;
-  scroll-behavior:smooth;
 }
 
+/* SIMPLE CLEAN SECTIONS */
 .section {
-  height:100vh;
-  display:flex;
-  align-items:center;
-  justify-content:center;
+  padding:80px 20px;
   text-align:center;
-  position:relative;
-  background-size:cover;
-  background-position:center;
+  background:#0a0a0a;
 }
 
-.overlay {
-  position:absolute;
-  width:100%;
-  height:100%;
-  background:rgba(0,0,0,0.45);
-}
-
-.content {
-  position:relative;
-  z-index:2;
-  max-width:700px;
-  padding:20px;
+.section.light {
+  background:#f5f5f5;
+  color:black;
 }
 
 h1 {
   font-family:'Playfair Display', serif;
-  font-size:2.8rem;
-  margin-bottom:15px;
+  font-size:2.5rem;
+  margin-bottom:20px;
 }
 
 p {
-  font-size:1.1rem;
+  max-width:700px;
+  margin:auto;
   line-height:1.6;
 }
 
@@ -62,15 +49,6 @@ p {
   max-width:600px;
   margin:auto;
   text-align:left;
-}
-
-.proposal h2 {
-  margin-bottom:20px;
-  font-family:'Playfair Display', serif;
-}
-
-.proposal p {
-  margin:8px 0;
 }
 
 .btn {
@@ -92,7 +70,6 @@ p {
   margin-top:15px;
   font-size:0.9rem;
   text-decoration:underline;
-  color:#333;
 }
 
 </style>
@@ -100,57 +77,37 @@ p {
 
 <body>
 
-<!-- HERO -->
-<section class="section" style="background-image:url('/mnt/data/Screenshot 2026-04-18 at 06-53-03 AK-Royalty-Yacht.pdf.png');">
-<div class="overlay"></div>
-<div class="content">
+<!-- INTRO -->
+<section class="section">
 <h1>Zidani Concierge</h1>
 <p>Private Yacht Residency Proposal</p>
-</div>
 </section>
 
-<!-- YACHT OVERVIEW -->
-<section class="section" style="background-image:url('/mnt/data/Screenshot 2026-04-18 at 06-54-09 AK-Royalty-Yacht.pdf.png');">
-<div class="overlay"></div>
-<div class="content">
+<!-- YACHT -->
+<section class="section">
 <h1>AK Royalty – 42M Superyacht</h1>
 <p>
-42-meter Palmer Johnson yacht, fully refitted in 2023. Designed for private residency, events, and seamless onboard living with full crew service.
+42-meter Palmer Johnson yacht, fully refitted in 2023. Designed for private residency, events, and luxury hosting.
 </p>
-</div>
 </section>
 
-<!-- INTERIOR -->
-<section class="section" style="background-image:url('/mnt/data/Screenshot 2026-04-18 at 06-53-46 AK-Royalty-Yacht.pdf.png');">
-<div class="overlay"></div>
-<div class="content">
-<h1>Interior Experience</h1>
+<!-- EXPERIENCE -->
+<section class="section">
+<h1>Onboard Experience</h1>
 <p>
-5 luxury cabins, master suite, indoor dining, and designer lounge areas with premium finishes and full entertainment systems.
+5 cabins, master suite, indoor and outdoor dining, multiple sun decks, jacuzzi, full crew service, and extensive water activities.
 </p>
-</div>
-</section>
-
-<!-- OUTDOOR -->
-<section class="section" style="background-image:url('/mnt/data/Screenshot 2026-04-18 at 06-53-21 AK-Royalty-Yacht.pdf.png');">
-<div class="overlay"></div>
-<div class="content">
-<h1>Outdoor Lifestyle</h1>
-<p>
-Multiple sun decks, jacuzzi, outdoor dining, lounge areas, and extensive water toys inventory for complete leisure and activity.
-</p>
-</div>
 </section>
 
 <!-- PROPOSAL -->
-<section class="section" style="background:#f5f5f5;">
-<div class="content">
+<section class="section light">
 
 <div class="proposal">
+
 <h2>Proposal Summary</h2>
 
 <p><strong>Vessel:</strong> AK Royalty – 42M Palmer Johnson</p>
-<p><strong>Guest Capacity:</strong> 12 Guests | 7 Crew</p>
+<p><strong>Guests:</strong> 12 | Crew: 7</p>
 <p><strong>Configuration:</strong> 1 Master / 2 VIP / 2 Twin</p>
 <p><strong>Duration:</strong> Monthly Residency</p>
 <p><strong>Price:</strong> $950,000 USD / Month</p>
@@ -158,28 +115,26 @@ Multiple sun decks, jacuzzi, outdoor dining, lounge areas, and extensive water t
 <br>
 
 <p><strong>Included Services:</strong></p>
-<p>• Captain & full professional crew</p>
-<p>• Full yacht management & operations</p>
-<p>• Daily housekeeping & linen service</p>
-<p>• Onboard dining & service staff</p>
-<p>• Water toys & activity equipment</p>
-<p>• Wellness & entertainment facilities</p>
+<p>• Captain & full crew</p>
+<p>• Full yacht operations</p>
+<p>• Housekeeping & service</p>
+<p>• Water toys & activities</p>
+<p>• Wellness & entertainment</p>
 
 <br>
 
 <p>
-A fully managed floating residence offering privacy, mobility, and high-end hospitality without operational responsibility.
+A fully managed floating residence offering privacy, flexibility, and high-end hospitality.
 </p>
 
 <a href="https://wa.link/0jj04n" class="btn">Proceed / Request Details</a>
 
-<a href="/mnt/data/AK-Royalty-Yacht.pdf" class="link" target="_blank">
+<a href="AK-Royalty-Yacht_compressed.pdf" target="_blank" class="link">
 View Full Yacht Brochure
 </a>
 
 </div>
 
-</div>
 </section>
 
 </body>
